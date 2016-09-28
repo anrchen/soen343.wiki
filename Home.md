@@ -12,7 +12,7 @@ Although we are communicating on Slack, some information are not displayed clear
 # Team meeting / September 30th
 ### Key points:
 * To divide the tasks (requirements analysis, architecture, design, implementation and testing)
-* Form the Documentation team, implementation team
+* Divide the roles (Back, Front, UX&Design)
 
 ### To-be-done list for the next meeting: 
-*  The Documentation team should have the precised Domain model set up by the end of this week-end
+*  The Documentation team should have the detailed Domain model set up by the end of this week-end.
