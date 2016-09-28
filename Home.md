@@ -4,7 +4,7 @@ Although we are communicating on Slack, some information are not displayed clear
 
 [Link to our project repository - **GitHub**](https://github.com/anrchen/soen343/)
 
-[Link to our project management system - **Taiga** ](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/)
+[Link to our project management system - **Taiga** ](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/) 
 
 [Link to our Communication tool - **Slack** ](https://soen343project.slack.com/)
 
