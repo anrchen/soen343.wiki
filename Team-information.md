@@ -28,3 +28,18 @@ Welcome to our project wiki! Please write down your name, availability and progr
 - Friday anytime after 16h30
 
 **Programming skills:** C#, Java, Web Programming(HTML, JavaScript, CSS)
+
+
+***
+
+**Name:** Costa Papadakos
+
+**Availability:**
+
+- Monday anytime after 12h00
+- Tuesday anytime after 10h30
+- Wednesday between 4h30 and 6h00
+- Thursday anytime after 10h30
+- Friday unavailable
+
+**Programming skills:** Java, Web Programming(PHP, Javascript, HTML, CSS)
