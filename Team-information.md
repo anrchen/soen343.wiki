@@ -38,7 +38,7 @@ Welcome to our project wiki! Please write down your name, availability and progr
 
 - Monday anytime after 12h00
 - Tuesday anytime after 10h30
-- Wednesday between 4h30 and 6h00
+- Wednesday between 16h30 and 18h00
 - Thursday anytime after 10h30
 - Friday unavailable
 
