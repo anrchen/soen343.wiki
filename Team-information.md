@@ -43,3 +43,16 @@ Welcome to our project wiki! Please write down your name, availability and progr
 - Friday unavailable
 
 **Programming skills:** Java, Web Programming(PHP, Javascript, HTML, CSS)
+
+***
+
+**Name:** Saif Mahabub
+
+**Availability:**
+- Monday anytime before 17h45
+- Tuesday anytime after 14h30
+- Wednesday anytime after 14h30
+- Thursday anytime after 14h30
+- Friday anytime after 16h45
+
+**Programming skills:** Java, Web Programming(HTML, PHP, JavaScript, CSS)
