@@ -56,3 +56,16 @@ Welcome to our project wiki! Please write down your name, availability and progr
 - Friday anytime after 16h45
 
 **Programming skills:** Java, Web Programming(HTML, PHP, JavaScript, CSS)
+
+***
+
+**Name:** Alexander Rosser
+
+**Availability:**
+- Monday all day or after 4pm (depends on the week)
+- Tuesday anytime after 12h35
+- Wednesday not available
+- Thursday anytime after 16h35
+- Friday anytime after 15h55
+
+**Programming skills:** Java, Web Programming(HTML, PHP, JavaScript, CSS, bootstrap)
