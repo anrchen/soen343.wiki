@@ -8,4 +8,5 @@ Although we are communicating on Slack, some information are not displayed clear
 * Divide the roles (Back, Front, UX&Design)
 
 ### To-be-done list for the next meeting: 
-*  The Documentation team should have the detailed Domain model set up by the end of this week-end.
+*  We should have at least completed the detailed Use Cases set up by the end of this week-end.
+*  Complete all tasks listed in this sprint.
