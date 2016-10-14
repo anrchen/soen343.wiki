@@ -9,4 +9,21 @@ Although we are communicating on Slack, some information are not displayed clear
 
 ### To-be-done list for the next meeting: 
 *  We should have at least completed the detailed Use Cases set up by the end of this week-end.
+*  Complete all tasks listed in this sprint. (Especially the use cases & model)
+
+
+# Team meeting / October 7th
+### Key points:
+* Review the use cases & domain model
+
+### To-be-done list for the next meeting: 
+*  We should have at least completed the detailed communication diagram by the end of this week-end, so we could start to code, at the latest, next week.
+*  Modify & update the use cases 
+
+
+# Team meeting / October 14th
+### Key points:
+* Sub-teams pick their task from Taiga
+
+### To-be-done list for the next meeting: 
 *  Complete all tasks listed in this sprint.
