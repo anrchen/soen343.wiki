@@ -27,3 +27,13 @@ Although we are communicating on Slack, some information are not displayed clear
 
 ### To-be-done list for the next meeting: 
 *  Complete all tasks listed in this sprint.
+
+
+# Team meeting / October 26th
+### Key points:
+* Finalized the use cases
+* Modifications following the changes
+* Finalized the implementation of index.php (Adriel and Chen)
+
+### To-be-done list for the next meeting: 
+*  Complete all tasks listed in this sprint.
