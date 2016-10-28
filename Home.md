@@ -5,7 +5,7 @@
 
 [Link to our Communication tool - **Slack** ](https://soen343project.slack.com/)
 
-[Link to our GoogleDrive for documentation - **GoogleDrive**]()
+[Link to our GoogleDrive for documentation - **GoogleDrive**](https://drive.google.com/drive/folders/0B6NsZ0HGMJg5amtPYkFiV0dtUU0?usp=sharing)
 
 **Note:**
 
