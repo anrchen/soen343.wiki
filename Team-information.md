@@ -70,6 +70,8 @@ Welcome to our project wiki! Please write down your name, availability and progr
 
 **Programming skills:** Java, Web Programming(HTML, PHP, JavaScript, CSS, bootstrap)
 
+***
+
 **Name:** Adriel Fabella
 
 **Availability:**
