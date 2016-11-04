@@ -69,3 +69,13 @@ Welcome to our project wiki! Please write down your name, availability and progr
 - Friday anytime after 15h55
 
 **Programming skills:** Java, Web Programming(HTML, PHP, JavaScript, CSS, bootstrap)
+
+**Name:** Adriel Fabella
+
+**Availability:**
+- Monday anytime 
+- Tuesday anytime
+- Wednesday anytime after 14h45
+- Thursday anytime
+
+**Programming skills:** Java, Web Programming(HTML, MySQL, PHP, JavaScript, CSS)
