@@ -13,7 +13,7 @@ Although we are communicating on Slack, some information are not displayed clear
 
 
 # Team meeting / October 7th
-[Taiga Sprint 2 https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/software-requirement-specification]
+[Taiga Sprint 2](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/software-requirement-specification)
 ### Key points:
 * Review the use cases & domain model
 
@@ -23,7 +23,7 @@ Although we are communicating on Slack, some information are not displayed clear
 
 
 # Team meeting / October 14th
-[Taiga Sprint 2 https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/software-requirement-specification]
+[Taiga Sprint 2](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/software-requirement-specification)
 ### Key points:
 * Sub-teams pick their task from Taiga
 
