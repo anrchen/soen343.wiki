@@ -5,7 +5,7 @@ Although we are communicating on Slack, some information are not displayed clear
 # Team meeting / September 30th
 ### Key points:
 * To divide the tasks (requirements analysis, architecture, design, implementation and testing)
-* Divide the roles (Back, Front, UX&Design)
+
 
 ### To-be-done list for the next meeting: 
 *  We should have at least completed the detailed Use Cases set up by the end of this week-end.
