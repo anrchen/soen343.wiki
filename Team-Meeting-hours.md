@@ -13,6 +13,7 @@ Although we are communicating on Slack, some information are not displayed clear
 
 
 # Team meeting / October 7th
+[Taiga Sprint 2 https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/software-requirement-specification]
 ### Key points:
 * Review the use cases & domain model
 
@@ -22,6 +23,7 @@ Although we are communicating on Slack, some information are not displayed clear
 
 
 # Team meeting / October 14th
+[Taiga Sprint 2 https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/software-requirement-specification]
 ### Key points:
 * Sub-teams pick their task from Taiga
 
@@ -30,6 +32,7 @@ Although we are communicating on Slack, some information are not displayed clear
 
 
 # Team meeting / October 26th
+[Taiga Sprint 4](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/sprint-4-313)
 ### Key points:
 * Finalized the use cases
 * Modifications following the changes
@@ -37,3 +40,16 @@ Although we are communicating on Slack, some information are not displayed clear
 
 ### To-be-done list for the next meeting: 
 *  Complete all tasks listed in this sprint.
+
+
+# Team meeting / November 4th 
+[Taiga Sprint 5](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/sprint-5-928)
+### Key points:
+* Information session on the progress of the implementations
+* Finalize the ER-Model & the SQL queries for database (Chen)
+* 
+
+### To-be-done list for the next meeting: 
+*  Everyone at this point should have a task for this week, if you don't have one, go pick one up on Taiga: [Taiga Sprint 5](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/sprint-5-928)
+*  Complete all tasks listed in this sprint. (on the Architectural representation)
+
