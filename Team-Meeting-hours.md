@@ -46,8 +46,8 @@ Although we are communicating on Slack, some information are not displayed clear
 [Taiga Sprint 5](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/sprint-5-928)
 ### Key points:
 * Information session on the progress of the implementations
-* Finalize the ER-Model & the SQL queries for database (Chen)
-* UPLOAD the class diagram (Phillip)
+* Finalize the ER-Model & the SQL queries for database (Chen)[DONE]
+* Upload the class diagram (Phillip)
 
 ### To-be-done list for the next meeting: 
 *  Everyone at this point should have a task for this week, if you don't have one, go pick one up on Taiga: [Taiga Sprint 5](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/sprint-5-928)
