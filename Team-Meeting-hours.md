@@ -62,4 +62,9 @@ Although we are communicating on Slack, some information are not displayed clear
 ### To-be-done list for the next meeting: 
 *  We should have at least completed the detailed report by next Tuesday (ones in the requirements)
 *  Front-end and back-end should be done by this week-end.
-
+*  Modify the communication diagrams [Chen]
+*  Modify the class diagram [Philip] (from Alex's domain model association change and the WaitList class change)
+*  Work on SAD [Saif]
+*  Work on SRS [Alex, Costa, Philip]
+*  Finish back-end & front-end [Chen, Adriel]
+*  
