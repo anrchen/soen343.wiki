@@ -53,3 +53,13 @@ Although we are communicating on Slack, some information are not displayed clear
 *  Everyone at this point should have a task for this week, if you don't have one, go pick one up on Taiga: [Taiga Sprint 5](https://tree.taiga.io/project/soen343admin-soen343-team-lotus/taskboard/sprint-5-928)
 *  Complete all tasks listed in this sprint. (on the Architectural representation)
 
+
+# Team meeting / Novermber 11th
+### Key points:
+* Finalize SAD and SRS
+
+
+### To-be-done list for the next meeting: 
+*  We should have at least completed the detailed report by next Tuesday (ones in the requirements)
+*  Front-end and back-end should be done by this week-end.
+
