@@ -75,5 +75,5 @@ Although we are communicating on Slack, some information are not displayed clear
 - Finalize Use case model/view (Adriel)
 - Update the modifyReservation/dropReservation communication diagram (Alex)
 - WaitList (Adriel & Chen)
-- SSD (Saif)
+- SSD add loop and remove dropReservation extra two lines(Saif)
 - FR & NFR(Costa)
