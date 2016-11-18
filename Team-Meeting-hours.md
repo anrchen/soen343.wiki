@@ -77,3 +77,4 @@ Although we are communicating on Slack, some information are not displayed clear
 - WaitList (Adriel & Chen)
 - SSD add loop and remove dropReservation extra two lines(Saif)
 - FR & NFR(Costa)
+- Update addReservation instead of addRoom (Chen)
