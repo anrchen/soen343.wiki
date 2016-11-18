@@ -76,4 +76,4 @@ Although we are communicating on Slack, some information are not displayed clear
 - Update the modifyReservation/dropReservation communication diagram (Alex)
 - WaitList (Adriel & Chen)
 - SSD (Saif)
-
+- FR & NFR(Costa)
