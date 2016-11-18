@@ -67,4 +67,13 @@ Although we are communicating on Slack, some information are not displayed clear
 *  Work on SAD [Saif]
 *  Work on SRS [Alex, Costa, Philip]
 *  Finish back-end & front-end [Chen, Adriel]
-*  
+
+# Team meeting / November 18th
+### Key points:
+- Update Class diagram (Philip)
+- State diagram (Adriel)
+- Finalize Use case model/view (Adriel)
+- Update the modifyReservation/dropReservation communication diagram (Alex)
+- WaitList (Adriel & Chen)
+- SSD (Saif)
+
