@@ -71,10 +71,10 @@ Although we are communicating on Slack, some information are not displayed clear
 # Team meeting / November 18th
 ### Key points:
 - Update Class diagram (Philip)
-- State diagram (Adriel)
+- Finalize State diagram (Philip)
 - Finalize Use case model/view (Adriel)
 - Update the modifyReservation/dropReservation communication diagram (Alex)
 - WaitList (Adriel & Chen)
-- SSD add loop and remove dropReservation extra two lines(Saif)
+- Fix SSD - add loop and remove dropReservation extra two lines(Saif)
 - FR & NFR(Costa)
 - Update addReservation instead of addRoom (Chen)
